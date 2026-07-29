@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+title: Detecting Intent-to-Speak from 2-4 EEG Electrodes
+message: >-
+  If you use this software or its findings, please cite both this
+  repository and the underlying ds003626 dataset.
+type: software
+authors:
+  - family-names: Tiwari
+    given-names: Suyash
+    alias: SYT20
+repository-code: >-
+  https://github.com/SYT20/EEG-study-detecting-intent-to-speak-from-2-4-electrodes
+abstract: >-
+  A leakage-audited EEG study testing whether intent-to-speak can be
+  detected above chance from 2-4 scalp electrodes in the 500 ms before
+  speech onset. Using OpenNeuro ds003626 (Nieto et al. 2022) with
+  leave-one-subject-out cross-validation, a 4-channel SVM-RBF reaches
+  balanced accuracy 0.801 (AUC 0.874) and a 2-channel variant reaches
+  0.778. However, the same pipeline applied to silent inner-speech
+  trials reaches 0.749, so the speech-specific lift is only +0.052, and
+  the discriminative channels are right-posterior rather than canonical
+  left-frontal-central speech-motor cortex. The defensible conclusion is
+  pre-speech-engagement-state detection containing a small
+  speech-specific component, not intent-to-speak decoding.
+keywords:
+  - EEG
+  - brain-computer interface
+  - speech onset
+  - intent detection
+  - low-density EEG
+  - leave-one-subject-out
+license: MIT
+date-released: '2026-07-29'
+references:
+  - type: article
+    title: >-
+      Thinking out loud, an open-access EEG-based BCI dataset for inner
+      speech recognition
+    authors:
+      - family-names: Nieto
+        given-names: Nicolás
+      - family-names: Peterson
+        given-names: Victoria
+      - family-names: Rufiner
+        given-names: Hugo Leonardo
+      - family-names: Kamienkowski
+        given-names: Juan Esteban
+      - family-names: Spies
+        given-names: Ruben
+    journal: Scientific Data
+    volume: '9'
+    year: 2022
+    doi: 10.1038/s41597-022-01147-2

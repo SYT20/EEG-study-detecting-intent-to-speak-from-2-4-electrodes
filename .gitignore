@@ -1,0 +1,47 @@
+# --- secrets: never commit ---
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+
+# --- python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+venv_new/
+env/
+
+# --- notebooks ---
+.ipynb_checkpoints/
+
+# --- data & artifacts (never committed; fetched by stage3_acquisition.ipynb) ---
+data/
+features/
+models/
+logs/
+optuna/
+*.fif
+*.bdf
+*.edf
+*.dat
+*.pkl
+*.npy
+*.npz
+
+# --- tooling / editors ---
+.vincent/
+.claude/
+.vscode/
+.idea/
+
+# --- os ---
+.DS_Store
+Thumbs.db
